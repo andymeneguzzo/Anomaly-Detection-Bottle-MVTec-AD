@@ -2,7 +2,6 @@
 
 - Author: Andrés C. Meneguzzo
 - Email: andres.meneguzzo@gmail.com
-- Phone: +39 344-289-6968
 - Linkedin: https://www.linkedin.com/in/andr%C3%A9s-christian-meneguzzo-12b00631b/
 
 Machine learning project to explore and learn about **unsupervised anomaly detection** for images and how to apply **Convolutional Autoencoder** on the **MVTec AD** dataset. My system learns to reconstruct "normal" samples and measures reconstruction errors to detect anomalies.
